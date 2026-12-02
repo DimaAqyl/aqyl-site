@@ -19,3 +19,41 @@
   margin: 40px auto;
   border-radius: 20px;
 }
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: start;
+}
+
+.about-image {
+  grid-column: 1;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  display: block;
+  border-radius: 20px;
+}
+
+.about-text {
+  grid-column: 2;
+}
+
+.principles {
+  grid-column: 2;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.gallery img {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
