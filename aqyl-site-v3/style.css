@@ -11,14 +11,6 @@
 .location-note b{font-size:13px}
 .location-note span{font-size:10px;line-height:1.6;color:var(--muted)}
 @media(max-width:600px){.photo-placeholder{min-height:300px}.person.featured .photo-placeholder{height:300px}}
-.about-photo {
-  display: block;
-  width: 100%;
-  max-width: 650px;
-  height: auto;
-  margin: 40px auto;
-  border-radius: 20px;
-}
 .about-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -26,34 +18,28 @@
   align-items: start;
 }
 
-.about-image {
-  grid-column: 1;
-}
-
 .about-image img {
   width: 100%;
-  max-width: 500px;
+  max-width: 480px;
   height: auto;
   display: block;
   border-radius: 20px;
 }
 
-.about-text {
-  grid-column: 2;
-}
-
-.principles {
-  grid-column: 2;
-}
-
-.gallery {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 20px;
-}
-
-.gallery img {
+.about-content {
   width: 100%;
-  height: auto;
-  border-radius: 20px;
+}
+
+.about-text p {
+  margin-bottom: 28px;
+}
+
+@media (max-width: 768px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-image img {
+    max-width: 100%;
+  }
 }
