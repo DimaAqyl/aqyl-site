@@ -11,19 +11,26 @@
 .location-note b{font-size:13px}
 .location-note span{font-size:10px;line-height:1.6;color:var(--muted)}
 @media(max-width:600px){.photo-placeholder{min-height:300px}.person.featured .photo-placeholder{height:300px}}
-.about-grid {
+ .about-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 50px;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 70px;
   align-items: start;
+}
+
+.about-image {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
 }
 
 .about-image img {
   width: 100%;
-  max-width: 480px;
-  height: auto;
-  display: block;
+  max-width: 430px;
+  height: 330px;
+  object-fit: cover;
   border-radius: 20px;
+  display: block;
 }
 
 .about-content {
@@ -37,9 +44,11 @@
 @media (max-width: 768px) {
   .about-grid {
     grid-template-columns: 1fr;
+    gap: 40px;
   }
 
   .about-image img {
     max-width: 100%;
+    height: auto;
   }
 }
