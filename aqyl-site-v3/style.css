@@ -11,3 +11,11 @@
 .location-note b{font-size:13px}
 .location-note span{font-size:10px;line-height:1.6;color:var(--muted)}
 @media(max-width:600px){.photo-placeholder{min-height:300px}.person.featured .photo-placeholder{height:300px}}
+.about-photo {
+  display: block;
+  width: 100%;
+  max-width: 650px;
+  height: auto;
+  margin: 40px auto;
+  border-radius: 20px;
+}
