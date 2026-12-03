@@ -63,3 +63,14 @@ transform: translateY(-215px);
     height: auto;
   }
 }
+.video-grid {
+  align-items: start !important;
+}
+
+.video-wrap {
+  transform: translateY(-90px);
+}
+
+.video-grid > div:last-child {
+  transform: translateY(80px);
+}
