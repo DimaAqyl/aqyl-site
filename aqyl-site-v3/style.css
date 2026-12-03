@@ -23,7 +23,7 @@
   flex-direction: column;
   gap: 16px;
   width: 100%;
-  transform: translateY(-120px);
+transform: translateY(-170px);
 }
 
 .about-image {
