@@ -160,3 +160,40 @@
     height: auto;
   }
 }
+.about-grid {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 70px !important;
+  align-items: start !important;
+}
+
+.about-image {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 16px !important;
+  width: 100% !important;
+}
+
+.about-image img {
+  display: block !important;
+  width: 100% !important;
+  max-width: 480px !important;
+  height: 350px !important;
+  object-fit: cover !important;
+  border-radius: 20px !important;
+}
+
+.about-content {
+  width: 100% !important;
+}
+
+@media (max-width: 600px) {
+  .about-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .about-image img {
+    max-width: 100% !important;
+    height: auto !important;
+  }
+}
