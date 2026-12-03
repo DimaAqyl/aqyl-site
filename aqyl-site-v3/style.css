@@ -16,6 +16,13 @@
   grid-template-columns: 1fr 1fr;
   gap: 70px;
   align-items: start;
+}
+
+.about-image {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
   transform: translateY(-120px);
 }
 
