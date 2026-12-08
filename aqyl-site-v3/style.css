@@ -106,3 +106,49 @@ transform: translateY(-215px);
 .video-grid > div:last-child {
   transform: translateY(80px);
 }
+/* Исправление мобильной версии */
+@media (max-width: 600px) {
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-bottom: 0 !important;
+    transform: none !important;
+    position: relative;
+  }
+
+  .about-image {
+    width: 100%;
+    max-width: 100%;
+    transform: none !important;
+    position: relative;
+  }
+
+  .about-image img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin: 0;
+    transform: none !important;
+  }
+
+  .video-grid {
+    align-items: start !important;
+    transform: none !important;
+  }
+
+  .video-wrap,
+  .video-grid > div:last-child {
+    transform: none !important;
+  }
+
+  .person-photo {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center top;
+  }
+}
