@@ -71,6 +71,14 @@ transform: translateY(-215px);
   transform: translateY(-90px);
 }
 
+.person-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 14px;
+}
 .video-grid > div:last-child {
   transform: translateY(80px);
 }
